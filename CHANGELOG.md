@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.8.3
+
+- Bugfix: Make the Open in Browser and plugin icons visible in dark themes.
+- Build against IntelliJ IDEA 2025.3 to match the minimum supported version (since-build 253).
+
 ## 0.8.2
 
 - Bugfix: Key Pattern (RegEx) now works without delimiters. If Left Key Delimiter is empty, the whole commit message is searched (e.g. `MRKT-\d+`).
