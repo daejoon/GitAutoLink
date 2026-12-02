@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.8.4
+
+- Bugfix: Fix broken icon and badge images in the plugin description shown in the IDE by keeping only plain text in the description section.
+
 ## 0.8.3
 
 - Bugfix: Make the Open in Browser and plugin icons visible in dark themes.
